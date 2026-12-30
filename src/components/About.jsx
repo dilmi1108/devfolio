@@ -104,7 +104,7 @@ const About = () => {
               {/* Education */}
               <motion.div
                 variants={textVariants}
-                className="glass-panel p-6 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+                className="glass-panel p-6 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm hover:shadow-md transition-all flex flex-col"
               >
                 <div className="flex items-center space-x-3 mb-3">
                   <div className="p-2.5 rounded-xl bg-indigo-600/10 text-indigo-600 dark:bg-cyan-400/10 dark:text-cyan-400">
@@ -112,23 +112,30 @@ const About = () => {
                   </div>
                   <h3 className="text-base font-bold text-slate-800 dark:text-slate-200">Education</h3>
                 </div>
-                <div className="space-y-1">
-                  <p className="text-sm font-semibold text-slate-800 dark:text-white">
-                    {personalInfo.education.degree}
-                  </p>
-                  <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                    {personalInfo.education.institution}
-                  </p>
-                  <p className="text-xs text-indigo-600 dark:text-cyan-400 font-mono pt-1">
-                    {personalInfo.education.duration}
-                  </p>
+                <div className="space-y-4">
+                  {personalInfo.education.map((edu, idx) => (
+                    <div
+                      key={idx}
+                      className={`space-y-1 ${idx > 0 ? 'pt-3 border-t border-slate-200/70 dark:border-white/10' : ''}`}
+                    >
+                      <p className="text-sm font-semibold text-slate-800 dark:text-white">
+                        {edu.degree}
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
+                        {edu.institution}
+                      </p>
+                      <p className="text-xs text-indigo-600 dark:text-cyan-400 font-mono pt-1">
+                        {edu.duration}
+                      </p>
+                    </div>
+                  ))}
                 </div>
               </motion.div>
 
               {/* Internship Work */}
               <motion.div
                 variants={textVariants}
-                className="glass-panel p-6 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+                className="glass-panel p-6 rounded-2xl border border-slate-200 dark:border-white/5 shadow-sm hover:shadow-md transition-all flex flex-col"
               >
                 <div className="flex items-center space-x-3 mb-3">
                   <div className="p-2.5 rounded-xl bg-indigo-600/10 text-indigo-600 dark:bg-cyan-400/10 dark:text-cyan-400">
@@ -136,16 +143,23 @@ const About = () => {
                   </div>
                   <h3 className="text-base font-bold text-slate-800 dark:text-slate-200">Experience</h3>
                 </div>
-                <div className="space-y-1">
-                  <p className="text-sm font-semibold text-slate-800 dark:text-white">
-                    Intern Software Developer
-                  </p>
-                  <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                    Sri Lanka Ports Authority
-                  </p>
-                  <p className="text-xs text-indigo-600 dark:text-cyan-400 font-mono pt-1">
-                    QA Testing & Full Stack Work
-                  </p>
+                <div className="space-y-4">
+                  {personalInfo.experience.map((exp, idx) => (
+                    <div
+                      key={idx}
+                      className={`space-y-1 ${idx > 0 ? 'pt-3 border-t border-slate-200/70 dark:border-white/10' : ''}`}
+                    >
+                      <p className="text-sm font-semibold text-slate-800 dark:text-white">
+                        {exp.role}
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
+                        {exp.company}
+                      </p>
+                      <p className="text-xs text-indigo-600 dark:text-cyan-400 font-mono pt-1">
+                        {exp.focus}
+                      </p>
+                    </div>
+                  ))}
                 </div>
               </motion.div>
             </div>

@@ -1,11 +1,31 @@
 import { motion } from 'framer-motion';
 import { 
   FaCode, FaServer, FaDatabase, FaBug, 
-  FaRobot, FaChartLine, FaTools 
+  FaRobot, FaChartLine, FaTools, FaPlug 
 } from 'react-icons/fa';
 
 const Skills = () => {
   const skillCategories = [
+    {
+      title: "Software Quality Assurance",
+      icon: FaBug,
+      color: "from-amber-500 to-yellow-400 dark:from-amber-400 dark:to-yellow-300",
+      glowColor: "group-hover:shadow-yellow-500/10",
+      skills: [
+        { name: "Manual Testing", level: 90 },
+        { name: "Test Planning", level: 80 },
+        { name: "Test Case Design", level: 85 },
+        { name: "Functional Testing", level: 85 },
+        { name: "Regression Testing", level: 80 },
+        { name: "Exploratory Testing", level: 80 },
+        { name: "Usability Testing", level: 75 },
+        { name: "UAT", level: 75 },
+        { name: "Cross-Browser Testing", level: 80 },
+        { name: "Mobile Testing", level: 80 },
+        { name: "Bug Reporting", level: 85 },
+        { name: "Defect Lifecycle", level: 80 }
+      ]
+    },
     {
       title: "Frontend Development",
       icon: FaCode,
@@ -16,42 +36,8 @@ const Skills = () => {
         { name: "CSS3", level: 85 },
         { name: "JavaScript", level: 85 },
         { name: "Tailwind CSS", level: 90 },
-        { name: "React.js", level: 80 }
-      ]
-    },
-    {
-      title: "Backend Development",
-      icon: FaServer,
-      color: "from-emerald-500 to-teal-400 dark:from-emerald-400 dark:to-teal-300",
-      glowColor: "group-hover:shadow-emerald-500/10",
-      skills: [
-        { name: "Java", level: 80 },
-        { name: "Spring Boot", level: 75 },
-        { name: "REST APIs", level: 80 }
-      ]
-    },
-    {
-      title: "Databases",
-      icon: FaDatabase,
-      color: "from-purple-500 to-indigo-400 dark:from-purple-400 dark:to-indigo-300",
-      glowColor: "group-hover:shadow-purple-500/10",
-      skills: [
-        { name: "MySQL", level: 80 },
-        { name: "MongoDB", level: 70 }
-      ]
-    },
-    {
-      title: "QA Engineering",
-      icon: FaBug,
-      color: "from-amber-500 to-yellow-400 dark:from-amber-400 dark:to-yellow-300",
-      glowColor: "group-hover:shadow-yellow-500/10",
-      skills: [
-        { name: "Manual Testing", level: 90 },
-        { name: "Test Case Design", level: 85 },
-        { name: "Bug Reporting", level: 85 },
-        { name: "Regression Testing", level: 80 },
-        { name: "Functional Testing", level: 85 },
-        { name: "UAT Testing", level: 75 }
+        { name: "React.js", level: 80 },
+        { name: "Angular", level: 75 }
       ]
     },
     {
@@ -61,9 +47,23 @@ const Skills = () => {
       glowColor: "group-hover:shadow-rose-500/10",
       skills: [
         { name: "Selenium WebDriver", level: 80 },
+        { name: "Playwright", level: 70 },
         { name: "TestNG", level: 80 },
-        { name: "Automation Framework Design", level: 75 },
-        { name: "Page Object Model", level: 80 }
+        { name: "Page Object Model", level: 80 },
+        { name: "Automation Framework Design", level: 75 }
+      ]
+    },
+    {
+      title: "Tools & Methods",
+      icon: FaTools,
+      color: "from-slate-500 to-slate-400 dark:from-slate-400 dark:to-slate-300",
+      glowColor: "group-hover:shadow-slate-500/10",
+      skills: [
+        { name: "Trello", level: 85 },
+        { name: "Chrome DevTools", level: 80 },
+        { name: "Git", level: 85 },
+        { name: "GitHub", level: 85 },
+        { name: "Agile / Scrum", level: 80 }
       ]
     },
     {
@@ -79,14 +79,34 @@ const Skills = () => {
       ]
     },
     {
-      title: "Other Tools & Methods",
-      icon: FaTools,
-      color: "from-slate-500 to-slate-400 dark:from-slate-400 dark:to-slate-300",
-      glowColor: "group-hover:shadow-slate-500/10",
+      title: "Backend Development",
+      icon: FaServer,
+      color: "from-emerald-500 to-teal-400 dark:from-emerald-400 dark:to-teal-300",
+      glowColor: "group-hover:shadow-emerald-500/10",
       skills: [
-        { name: "Git", level: 85 },
-        { name: "GitHub", level: 85 },
-        { name: "Agile Methodology", level: 80 }
+        { name: "Java", level: 80 },
+        { name: "Spring Boot", level: 75 },
+        { name: "REST APIs", level: 80 }
+      ]
+    },
+    {
+      title: "API Testing",
+      icon: FaPlug,
+      color: "from-orange-500 to-amber-400 dark:from-orange-400 dark:to-amber-300",
+      glowColor: "group-hover:shadow-yellow-500/10",
+      skills: [
+        { name: "Postman", level: 80 },
+        { name: "REST API Testing", level: 80 }
+      ]
+    },
+    {
+      title: "Databases",
+      icon: FaDatabase,
+      color: "from-purple-500 to-indigo-400 dark:from-purple-400 dark:to-indigo-300",
+      glowColor: "group-hover:shadow-purple-500/10",
+      skills: [
+        { name: "MySQL", level: 80 },
+        { name: "MongoDB", level: 70 }
       ]
     }
   ];

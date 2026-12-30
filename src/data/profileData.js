@@ -9,21 +9,41 @@ export const personalInfo = {
     "Automation Tester",
     "Web Developer"
   ],
-  summary: "Software Developer Intern with experience in Full Stack Development, Test Automation, Manual Testing, and Modern Web Technologies. Passionate about building scalable applications and ensuring software quality through effective testing strategies.",
-  aboutIntro: "I am a detail-oriented, passionate Software Developer Intern with a solid foundation in building web applications and verifying their quality through manual and automated testing. I enjoy problem-solving and writing clean, maintainable code both on the frontend and backend.",
-  aboutSLPA: "I have experience working as an intern software developer at the Sri Lanka Ports Authority (SLPA), where I engaged in Full Stack Development, QA testing activities, database integration, and collaborated closely with cross-functional teams to maintain and optimize critical application modules.",
+  summary: "ISTQB Certified Software Quality Assurance Intern who finds bugs before users do. I test web and mobile applications, both manually and with automation, to make them reliable and easy to use.",
+  aboutIntro: "I enjoy exploring how applications work and finding where they break. With a background in software development, I look at quality from both sides as a developer who builds features and as a tester who makes sure they work.",
+  aboutSLPA: "My internship experience covers both software quality assurance and software development. I have tested web and mobile applications, reported defects and worked with teams to fix them, and built features using Angular, Spring Boot and MySQL.",
   
-  education: {
-    degree: "National Diploma in Technology (NDT)",
-    institution: "Institute of Technology, University of Moratuwa",
-    duration: "2023 - Present"
-  },
+  education: [
+    {
+      degree: "Bachelor of Information Technology (BIT)",
+      institution: "University of Moratuwa",
+      duration: "2026 - Present"
+    },
+    {
+      degree: "National Diploma in Technology (NDT)",
+      institution: "Institute of Technology, University of Moratuwa",
+      duration: "2023 - Present"
+    }
+  ],
+
+  experience: [
+    {
+      role: "Software QA Intern",
+      company: "Arcforth · Present",
+      focus: "Manual, API & Performance Testing"
+    },
+    {
+      role: "Software Developer & SQA Intern",
+      company: "Sri Lanka Ports Authority · 6 months",
+      focus: "Full Stack Development & QA"
+    }
+  ],
   
   statistics: [
-    { label: "Projects Completed", value: 12, suffix: "+" },
-    { label: "Technologies Learned", value: 20, suffix: "+" },
-    { label: "Internship Experience", value: 6, suffix: " Months" },
-    { label: "Certifications", value: 8, suffix: "+" }
+    { label: "Projects Completed", value: 23, suffix: "+" },
+    { label: "Technologies Learned", value: 24, suffix: "+" },
+    { label: "Internship Experience", value: 12, suffix: " Months" },
+    { label: "Certifications", value: 10, suffix: "+" }
   ],
   
   contact: {
