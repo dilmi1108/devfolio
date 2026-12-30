@@ -107,6 +107,34 @@ export const personalInfo = {
   
   certifications: [
     {
+      id: "cert-6",
+      title: "ISTQB® Certified Tester",
+      issuer: "ISTQB",
+      date: "2026",
+      icon: "FaAward"
+    },
+    {
+      id: "cert-9",
+      title: "Introduction to Software Quality Assurance",
+      issuer: "CODL, University of Moratuwa",
+      date: "2025",
+      icon: "FaAward"
+    },
+    {
+      id: "cert-7",
+      title: "Postman API Fundamentals Student Expert",
+      issuer: "Postman",
+      date: "2025",
+      icon: "FaAward"
+    },
+    {
+      id: "cert-8",
+      title: "Introduction to JMeter",
+      issuer: "Simplilearn SkillUp",
+      date: "2025",
+      icon: "FaAward"
+    },
+    {
       id: "cert-1",
       title: "Selenium WebDriver & TestNG Automation",
       issuer: "Institute of Developer Stack",
@@ -114,32 +142,11 @@ export const personalInfo = {
       icon: "FaGraduationCap"
     },
     {
-      id: "cert-2",
-      title: "React - The Complete Guide",
-      issuer: "Udemy",
-      date: "2025",
-      icon: "FaReact"
-    },
-    {
-      id: "cert-3",
-      title: "Java Programming Masterclass",
-      issuer: "Oracle Academy / Udemy",
-      date: "2024",
-      icon: "FaJava"
-    },
-    {
       id: "cert-4",
       title: "Python Programming ",
       issuer: "Open UOM",
       date: "2025",
       icon: "FaBug"
-    },
-    {
-      id: "cert-5",
-      title: "Spring Boot & RESTful APIs Development",
-      issuer: "Udemy",
-      date: "2024",
-      icon: "FaCogs"
     }
   ]
 };

@@ -81,6 +81,17 @@ export const projectsData = [
     featured: false
   },
   {
+    id: 9,
+    title: "Riyahala Playwright Automation",
+    description: "End-to-end automated test suite for the Riyahala vehicle marketplace built with Playwright and JavaScript using the Page Object Model. Covers authentication, smoke tests, vehicle listings, ad posting, and saved items, with reusable fixtures and GitHub Actions CI integration.",
+    category: "QA Projects",
+    techStack: ["Playwright", "JavaScript", "Page Object Model", "Node.js", "GitHub Actions"],
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=600&q=80",
+    github: "https://github.com/dilmi1108/riyahala-playwright-automation",
+    demo: "https://github.com/dilmi1108/riyahala-playwright-automation",
+    featured: false
+  },
+  {
     id: 8,
     title: "StudentRegistrationForm",
     description: "Performance benchmarking of Web REST APIs, configuring concurrent threads in JMeter to test latency under high user traffic conditions.",
