@@ -32,7 +32,7 @@ export const projectsData = [
     category: "Web Development",
     techStack: ["Html", "CSS", "JavaScript", "PHP", "MySQL"],
     image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80",
-    github: "https://github.com/dilmi-sooriyaarachchi/conference-management",
+    github: "https://github.com/dilmi1108/WebBasedConferenceDayManagementSystem",
     demo: "https://conference-management.example.com",
     featured: false
   },
@@ -54,7 +54,7 @@ export const projectsData = [
     category: "Full Stack",
     techStack: ["Java SE", "Swing UI", "JDBC", "MySQL", "Report Generation"],
     image: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80",
-    github: "https://github.com/dilmi-sooriyaarachchi/library-management",
+    github: "https://github.com/dilmi1108/LibraryManagementSystem",
     demo: "https://library-management.example.com",
     featured: false
   },
