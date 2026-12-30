@@ -191,10 +191,10 @@ const Hero = () => {
               transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }}
               className="absolute top-4 -left-6 glass-panel rounded-xl px-4 py-2 border border-white/20 dark:border-white/5 flex items-center space-x-2 shadow-lg"
             >
-              <span className="text-xl">💻</span>
+              <span className="text-xl">🛡️</span>
               <div className="text-left">
-                <p className="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">Developer</p>
-                <p className="text-xs font-extrabold text-slate-800 dark:text-white">Full Stack</p>
+                <p className="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">ISTQB® Certified</p>
+                <p className="text-xs font-extrabold text-slate-800 dark:text-white">QA Engineer</p>
               </div>
             </motion.div>
 
@@ -203,10 +203,10 @@ const Hero = () => {
               transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut', delay: 2 }}
               className="absolute bottom-10 -right-6 glass-panel rounded-xl px-4 py-2 border border-white/20 dark:border-white/5 flex items-center space-x-2 shadow-lg"
             >
-              <span className="text-xl">🛡️</span>
+              <span className="text-xl">💻</span>
               <div className="text-left">
-                <p className="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">QA Quality</p>
-                <p className="text-xs font-extrabold text-slate-800 dark:text-white">Test Automation</p>
+                <p className="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">Developer</p>
+                <p className="text-xs font-extrabold text-slate-800 dark:text-white">Full Stack</p>
               </div>
             </motion.div>
 

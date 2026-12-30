@@ -85,23 +85,23 @@ export const personalInfo = {
   achievements: [
     {
       id: "ach-1",
-      title: "Automated Regression Test Suite",
-      description: "Automated regression testing workflows for web applications, reducing manual testing efforts and speed-testing feedback cycles."
+      title: "ISTQB® Certified Tester (2026)",
+      description: "Earned the globally recognized ISTQB® software testing certification alongside full-time internship work."
     },
     {
       id: "ach-2",
-      title: "Full Stack E-Commerce Delivery",
-      description: "Designed, implemented, and tested a clothing e-commerce store with functional shopping cart, secure API handling, and management dashboards."
+      title: "International Client Product QA at Arcforth",
+      description: "Assuring quality for international client products at Arcforth, including SaaS platforms, online marketplaces, and point-of-sale applications."
     },
     {
       id: "ach-3",
-      title: "Conference Day Management System",
-      description: "Co-developed a conference scheduler app with custom database queries and clean UI filters, receiving high commendations."
+      title: "Research Poster – 4th International Research Conference 2025",
+      description: "Presented the team research poster “Smart Garment Production Tracking and Optimization” at the 4th International Research Conference 2025 at ITUM, contributing toward smart manufacturing."
     },
     {
       id: "ach-4",
-      title: "Academic Project Recognition",
-      description: "Developed academic management systems during the NDT course at University of Moratuwa, demonstrating excellence in software design."
+      title: "CI-Integrated Playwright Automation",
+      description: "Built a modular Page Object Model test automation suite (riyahala-playwright-automation) integrated with GitHub Actions CI."
     }
   ],
   

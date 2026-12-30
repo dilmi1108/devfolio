@@ -3,10 +3,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const loadingSteps = [
   "systemctl start dilmi-portfolio.service",
-  "Loading Full Stack modules...",
-  "Loading QA automation scripts...",
-  "Connecting to Sri Lanka Ports Authority systems...",
-  "Establishing secure connection...",
+  "Verifying ISTQB® certification...",
+  "Loading Playwright & Selenium suites...",
+  "Loading API, JMeter & Full Stack modules...",
+  "Syncing Arcforth QA workspace...",
   "Dilmi Sooriyaarachchi Portfolio [READY]"
 ];
 
